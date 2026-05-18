@@ -1,0 +1,33 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(git commit -m ' *)",
+      "Bash(git branch *)",
+      "Bash(curl -fsSL https://cli.github.com/packages/githubcli-archive-keyring.gpg)",
+      "Bash(sudo dd of=/usr/share/keyrings/githubcli-archive-keyring.gpg)",
+      "Bash(dpkg --print-architecture)",
+      "Bash(echo \"deb [arch=$\\(dpkg --print-architecture\\) signed-by=/usr/share/keyrings/githubcli-archive-keyring.gpg] https://cli.github.com/packages stable main\")",
+      "Bash(sudo tee /etc/apt/sources.list.d/github-cli.list)",
+      "Bash(sudo apt-get update -qq)",
+      "Bash(sudo apt-get install -y gh)",
+      "Bash(sudo snap install gh)",
+      "Bash(wget -q https://github.com/cli/cli/releases/download/v2.63.0/gh_2.63.0_linux_amd64.tar.gz -O /tmp/gh.tar.gz)",
+      "Bash(tar xzf *)",
+      "Read(//tmp/gh_2.63.0_linux_amd64/**)",
+      "Bash(/tmp/gh_2.63.0_linux_amd64/bin/gh auth *)",
+      "Bash(git add *)",
+      "Bash(git remote *)",
+      "Bash(git push *)",
+      "Read(//home/teknika/.ssh/**)",
+      "Bash(ssh -T git@github.com)",
+      "Bash(git checkout *)",
+      "Bash(git rm *)",
+      "Bash(git -C /home/teknika/Desktop/doctor-booking status --short)",
+      "Bash(node -e \"console.log\\('JWT_SECRET:', require\\('crypto'\\).randomBytes\\(32\\).toString\\('hex'\\)\\); console.log\\('PHONE_ENCRYPTION_KEY:', require\\('crypto'\\).randomBytes\\(32\\).toString\\('hex'\\)\\);\")",
+      "Bash(npm run *)",
+      "Bash(npx tsc *)",
+      "Bash(pip3 install *)",
+      "Bash(python3 -c \"import docx; print\\('ok'\\)\")"
+    ]
+  }
+}
